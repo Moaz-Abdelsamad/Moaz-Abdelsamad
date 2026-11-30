@@ -41,6 +41,6 @@ I work with data: cleaning it, querying it in SQL, and turning it into reports a
 <a href="https://www.linkedin.com/in/moaz-abdelsamad-758b01267"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn" height="35" /></a>
 <a href="mailto:moazqendeel@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="Email" height="35" /></a>
 <a href="https://wa.me/201013971021"><img src="https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white&style=for-the-badge" alt="WhatsApp" height="35" /></a>
-<a href="https://discord.com/users/1310598527562547231"><img src="https://img.shields.io/badge/Discord-moaz30190-5865F2?logo=discord&logoColor=white&style=for-the-badge" alt="Discord: moaz30190" height="35" /></a>
+<a href="https://discord.com/users/1310598527562547231"><img src="https://img.shields.io/badge/Discord-moaz30190-5865F2?logo=discord&logoColor=white&style=for-the-badge" alt="Discord" height="35" /></a>
 
 </div>
